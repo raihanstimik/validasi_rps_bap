@@ -8,7 +8,7 @@ Untuk meminimalkan potensi kegagalan impor modul (*ModuleNotFoundError*) saat in
 Buka Terminal / Command Prompt di folder proyek Anda, lalu salin dan jalankan perintah tunggal berikut:
 
 ```bash
-pip install mysql-connector-python tkcalendar fpdf2 PyPDF2 python-dotenv pyinstaller
+pip install pymysql>=1.0 pdfplumber>=0.10 PyPDF2>=3.0 fpdf2>=2.7 tkcalendar>=1.6
 
 ```
 
